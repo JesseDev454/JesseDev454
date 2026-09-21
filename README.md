@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Goodluck  
+# 👋 Hi, I'm Goodluck Jesse Kassa
 
 💻 Software Engineering student at Nile University, Nigeria  
 
